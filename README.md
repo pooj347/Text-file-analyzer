@@ -6,7 +6,7 @@ A Python-based menu-driven application for analyzing `.txt` files, searching for
 
 - Display the current working directory and available files
 - Analyze a text file
-- Count lines, characters, words, and unique words
+- Count lines, characters, words, and unique number of words
 - Count special characters
 - Count lowercase and uppercase letters
 - Search for a word or phrase in a text file
@@ -80,6 +80,6 @@ This project demonstrates practical use of Python file handling, strings, collec
 
 ## Author
 
-**S.T. Poojaa**
+**Poojaa Shanmugham Thirunavukarasu**
 
 GitHub: [@pooj347](https://github.com/pooj347)
