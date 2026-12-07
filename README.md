@@ -80,6 +80,8 @@ This project demonstrates practical use of Python file handling, strings, collec
 
 ## Author
 
-**Poojaa Shanmugham Thirunavukarasu**
+**Poojaa Thirunavukarasu**
 
 GitHub: [@pooj347](https://github.com/pooj347)
+LinkedIn: [Connect with me](https://www.linkedin.com/in/poojaa-thirunavukarasu/)
+Portfolio: [Beyond Code.](https://pooj347.github.io/poojaa-techfolio/)
