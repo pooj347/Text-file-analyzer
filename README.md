@@ -63,16 +63,16 @@ Place a `.txt` file in the project directory and select the required option from
 ## 📸 Screenshots
 
 ### Main Menu
-![Main Menu](screenshots/main-menu.jpeg)
+![Main Menu](screenshots/main%20menu.jpeg)
 
 ### File Details
-![File Details](screenshots/file-details.jpeg)
+![File Details](screenshots/file%20details.jpeg)
 
 ### String Search
-![String Search](screenshots/search-a-string.jpeg)
+![String Search](screenshots/search%20a%20string.jpeg)
 
 ### Text to Voice
-![Text to Voice](screenshots/text-to-speech.jpeg)
+![Text to Voice](screenshots/text%20to%20audio.jpeg)
 
 ## Learning Outcomes
 
